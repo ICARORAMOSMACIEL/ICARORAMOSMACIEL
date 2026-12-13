@@ -1,12 +1,14 @@
 # Olá, eu sou Icaro Ramos Maciel 👋
 
-Estudante de **comércio exterior** em Joinville/SC, interessado na interseção entre
-negócios internacionais, logística e tecnologia. Uso Python e análise de dados
-para transformar problemas operacionais em soluções práticas.
+Estudante de **comércio exterior** e pós-graduando em **Ciência de Dados e IA**,
+em Joinville/SC. Tenho interesse na interseção entre negócios internacionais,
+logística e tecnologia, e uso Python e análise de dados para transformar
+problemas operacionais em soluções práticas.
 
 ## O que eu estudo e pratico
 
 - 🌎 Comércio exterior e logística
+- 🤖 Ciência de dados e inteligência artificial
 - 🐍 Python para automação e análise de dados
 - 🗄️ SQL e PostgreSQL
 - 📊 KPIs, relatórios e visualização de dados
